@@ -11,17 +11,17 @@
 - title: Experience
   type: time_table
   contents:
-    - title: AI/ML Lead Engineer
+    - title: Senior Applied AI/ML Engineer
       institution: BMW Group, Munich, Germany
-      year: 11/2024 - Present
+      year: 01/2025 - Present
       description:
-        - Lead of AI task force for critical braking system recalls, developing multimodal models (audio, time-series, image) with 91% accuracy.
-        - Extended NLP models context window (4096+ tokens) for long-document analysis.
-        - Management of 500k € annual budget for strategic AI initiatives and cloud services.
+        - Developed diagnostic models for sensor data, audio and images.
+        - Built a sliding-window NLP pipeline for long engineering reports.
+        - Provide technical direction for an AI team.
 
     - title: Research Position (Computer Graphics)
       institution: Johannes Kepler University, Linz, Austria
-      year: 03/2025 - Present
+      year: 03/2025 - 09/2025
       description:
         - Developing convolutional architectures for focus-based image segmentation using learned noise statistics.
 
@@ -31,28 +31,31 @@
       description:
         - Implemented Deep Learning and Implicit Neural Networks (INN) for retina vessel identification in low-res images.
 
-    - title: AI/ML Specialist
+    - title: Applied AI/ML Engineer
       institution: BMW Group, Munich, Germany
-      year: 01/2022 - 11/2024
+      year: 01/2022 - 12/2024
       description:
-        - Designed AWS ETL pipelines processing 350+ parameters from 200k vehicles.
-        - Deployed predictive maintenance models reducing recalls by 30%.
-        - Fine-tuned GPT-2/LLMs for multilingual damage classification (86% accuracy) and mechanic support.
+        - Built AWS data pipelines for vehicle analytics.
+        - Deployed predictive maintenance models.
+        - Automated multilingual damage classification.
 
     - title: Research Scientist (Optimization)
       institution: BMW Group, Munich, Germany
       year: 10/2018 - 12/2021
       description:
-        - Developed bi-objective genetic algorithms for powertrain component positioning, achieving 13.6% volume reduction.
+        - Developed genetic algorithms for powertrain component positioning.
 
 - title: Education
   type: time_table
   contents:
+    - title: Ph.D. in Computer Science
+      institution: Johannes Kepler University, Linz, Austria
+      year: 03/2026 - Present
     - title: M.Sc. in Artificial Intelligence
       institution: Johannes Kepler University, Linz, Austria
-      year: 10/2023 - Present
+      year: 10/2023 - 06/2026
       description:
-        - Advisor Prof. Sepp Hochreiter. Thesis on Direct Preference Optimization (DPO) vs RLHF.
+        - Advisor Prof. Sepp Hochreiter. Thesis on preference learning in continuous control.
     
     - title: Ph.D. (Dr.-Ing.) in Optimization & Numerical Methods
       institution: Ruhr-University Bochum, Germany

@@ -1,12 +1,11 @@
 {
   "basics": {
     "name": "Giovanni Filomeno, Ph.D.",
-    "label": "AI/ML Lead Engineer & Researcher",
+    "label": "Senior Applied AI/ML Engineer",
     "image": "",
     "email": "giovanni.filomeno.30@gmail.com",
-    "phone": "+49 15255435071",
     "url": "https://giovannifilomeno.github.io",
-    "summary": "Specialized engineer, focused on numerical computation, optimization, and artificial intelligence (AI). Significant experience in the application of numerical methods and optimization. Growing AI expertise through industrial role and academic pursuits, including a JKU master's program and a Stanford University professional course, with a goal of leveraging acquired skills to develop innovative solutions in complex industrial contexts.",
+    "summary": "I develop industrial AI systems at BMW Group and study multimodal retrieval and recommendation at Johannes Kepler University Linz.",
     "location": {
       "address": "Munich, Germany",
       "postalCode": "",
@@ -35,30 +34,27 @@
   "work": [
     {
       "name": "BMW Group",
-      "position": "AI/ML Lead Engineer",
+      "position": "Senior Applied AI/ML Engineer",
       "location": "Munich, Germany",
-      "startDate": "2024-11",
+      "startDate": "2025-01",
       "endDate": "Present",
-      "summary": "Leading AI initiatives across predictive maintenance, multilingual NLP, and industrial deployment for global BMW programs.",
+      "summary": "Building production AI systems for automotive engineering.",
       "highlights": [
-        "Member of task force for Continental braking system recall; built AI models across time-series, audio, and image data achieving 91% accuracy in detecting faulty brakes (diagnostic efficiency improvement).",
-        "Extended multilingual damage classification models from 512 to 4096 tokens and implemented sliding-window processing for >10k-token documents to enhance long-context understanding.",
-        "Operationalized previously fine-tuned GPT-2 for international rollout and enabled cross-team independent deployment and usage.",
-        "Managed 500k € annual budget for strategic AI initiatives, training, and cloud services."
+        "Developed models for brake diagnostics using time series, audio and images.",
+        "Built a sliding-window NLP pipeline for documents exceeding 10,000 tokens.",
+        "Provide technical direction for a team of three AI/ML engineers."
       ]
     },
     {
       "name": "BMW Group",
-      "position": "AI/ML Specialist",
+      "position": "Applied AI/ML Engineer",
       "location": "Munich, Germany",
       "startDate": "2022-01",
-      "endDate": "2024-11",
+      "endDate": "2024-12",
       "summary": "Developed production-grade AI systems for automotive analytics, predictive maintenance, and multilingual NLP automation.",
       "highlights": [
-        "Designed and implemented AWS ETL pipeline (S3, Glue, QuickSight, Athena) processing 350+ parameters from 200,000 vehicles to optimize BMW powertrain, with projected deployment to 3 million vehicles.",
-        "Built PyTorch predictive maintenance models reducing vehicle recalls by 30% and contributed to ZF 8HP recall task force.",
-        "Implemented NLP models to classify damage reports in 10 languages (86% accuracy) and fine-tuned GPT-2 on repair protocols improving response time by 90%.",
-        "Managed 150k € annual budget for cloud computing and training; supervised 6 Master's and 1 Ph.D. students; oversaw data compliance and exchange contracts with MAGNA/ZF."
+        "Built AWS pipelines and PyTorch predictive maintenance models.",
+        "Automated damage report classification in ten languages and supervised graduate researchers."
       ]
     },
     {
@@ -70,7 +66,7 @@
       "summary": "Researched optimization algorithms and design automation for electric powertrains and automotive components.",
       "highlights": [
         "Developed mathematical model correlating component dimensions with characteristics, enabling broader solution exploration and EMI filter volume optimization.",
-        "Created bi-objective real-coded genetic algorithm for constrained component positioning, achieving 13.6% volume reduction in BMW i3 powertrain.",
+        "Developed a genetic algorithm for constrained component positioning.",
         "Validated automatic design optimization results with numerical simulations across constrained design spaces."
       ]
     },
@@ -90,7 +86,7 @@
       "position": "University Research Position",
       "location": "Linz, Austria",
       "startDate": "2025-03",
-      "endDate": "Present",
+      "endDate": "2025-09",
       "summary": "Developing focus-based image segmentation methods using deep learning for stacked image datasets.",
       "highlights": [
         "Built convolutional architectures to segment in-focus and out-of-focus regions using learned noise statistics."
@@ -126,9 +122,9 @@
       "institution": "Johannes Kepler University",
       "location": "Linz, Austria",
       "url": "https://www.jku.at/",
-      "area": "Computer Science (Recommender Systems)",
+      "area": "Computer Science (Multimodal Retrieval and Recommender Systems)",
       "studyType": "Ph.D. Candidate",
-      "startDate": "2026-01",
+      "startDate": "2026-03",
       "endDate": "Present",
       "score": "",
       "courses": [
@@ -143,11 +139,11 @@
       "area": "Artificial Intelligence",
       "studyType": "M.Sc.",
       "startDate": "2023-10",
-      "endDate": "Present",
+      "endDate": "2026-06",
       "score": "",
       "courses": [
         "Advisor: Prof. Sepp Hochreiter (Inventor of LSTM)",
-        "Thesis: Navigation without Reward: Direct Preference Optimization (DPO) — implicit policy learning in continuous spaces",
+        "Thesis: Preference Learning without Explicit Reward Modeling: Core Principles from a Controlled Testbed",
         "Awards: 2x JKU Merit Scholarship for Academic Excellence (2024, 2025)"
       ]
     },
@@ -417,22 +413,19 @@
       "url": ""
     },
     {
-      "name": "Direct Preference Optimization vs RLHF for Fine-Tuning LLMs",
-      "summary": "Comparative pipeline for DPO and RLHF on preference-driven tasks such as maze solving and long-context QA.",
-      "highlights": [
-        "Investigates alignment stability, generalization, and sample efficiency",
-        "Analyzes preference signal quality and reward shaping"
-      ],
+      "name": "Preference learning in continuous control",
+      "summary": "Offline preference learning without an explicit reward model.",
+      "highlights": [],
       "startDate": "2025",
-      "endDate": "Present",
-      "url": ""
+      "endDate": "2026-06",
+      "url": "https://github.com/GiovanniFilomeno/Direct_Preference_Learning_LLM_Thesis"
     },
     {
       "name": "Focus-based Image Segmentation using Deep Learning",
       "summary": "Convolutional architectures segmenting in-focus and out-of-focus regions in stacked image datasets based on learned noise statistics.",
       "highlights": [],
       "startDate": "2025-03",
-      "endDate": "Present",
+      "endDate": "2025-09",
       "url": ""
     },
     {

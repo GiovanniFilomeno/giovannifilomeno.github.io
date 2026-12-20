@@ -1,11 +1,10 @@
 ---
-layout: cv
+layout: null
 permalink: /cv/
-title: cv
-nav: true
-nav_order: 5
-cv_pdf: CV_Giovanni_Filomeno.pdf # you can also use external links here
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
+sitemap: false
 ---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Giovanni Filomeno | CV</title>
+<meta http-equiv="refresh" content="0; url=../#cv">
+</head><body><a href="../#cv">Continue to CV</a></body></html>

@@ -1,0 +1,36 @@
+:root{--ink:#172721;--green:#00694e;--line:#cdd7cf;background:#f9faf7;color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+body{max-width:1160px;margin:auto;padding:0 5%}
+header,footer,nav,.links{display:flex;align-items:center;gap:1.55rem}
+header,footer{justify-content:space-between;padding:1.4rem 0}
+a{color:var(--green);font-weight:550;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:.25em}
+nav a,.mark,h3 a{color:inherit}
+.mark{font-size:1.6rem;letter-spacing:-.08em;font-weight:750}
+span,h3 a:hover{color:var(--green)}
+nav,.links,footer{font-size:.88rem}
+.hero,section{display:grid;align-items:center;grid-template-columns:1.65fr 1fr;gap:7%;padding:clamp(3rem,7vw,6rem) 0}
+img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
+h1,h2,h3{line-height:1.13;letter-spacing:-.04em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5vw,3.8rem);letter-spacing:-.065em;margin:.75rem 0 1rem}
+h2{font-size:1.8rem}
+h3,.role{font-size:1.27rem;margin:.5rem 0;font-weight:600;letter-spacing:-.025em}
+p{color:#45554f;margin:.7rem 0 0}
+.role{color:var(--ink);line-height:1.35}
+small{font:600 .72rem/1.5 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.065em;color:var(--green)}
+.links{flex-wrap:wrap;margin-top:1.7rem;gap:1.2rem}
+.button{display:inline-block;background:var(--green);color:white;padding:.72em 1.15em;border-radius:6px;font-size:.9rem}
+section,footer,header{border-top:1px solid var(--line)}
+header{border-top:0;border-bottom:1px solid var(--line)}
+section{grid-template-columns:30% 1fr;align-items:start;padding:3.6rem 0}
+article+article{margin-top:2rem}
+.paper{display:block;color:var(--ink);margin:.8rem 0}
+#cv .button{margin-top:1.4rem}
+@media(max-width:780px){
+.hero,section{grid-template-columns:1fr;gap:1.6rem;padding:2.5rem 0}
+img{grid-row:1;width:135px;aspect-ratio:1;border-radius:50%}
+nav,.links,footer{gap:.85rem;font-size:.82rem}
+header,footer{gap:.5rem;flex-wrap:wrap}
+h1{font-size:clamp(2rem,9vw,3.2rem)}
+.role{font-size:1.1rem}
+}

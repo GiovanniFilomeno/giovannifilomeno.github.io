@@ -1,7 +1,10 @@
 github_users:
-  - giofilo
+  - GiovanniFilomeno
 
 repo_description_lines_max: 2
 
 github_repos:
-  - giofilo/Direct_Preference_Learning_LLM_Thesis
+  - GiovanniFilomeno/Direct_Preference_Learning_LLM_Thesis
+  - GiovanniFilomeno/Retina_segmentation_with_Implicit_Neural_Representation
+  - GiovanniFilomeno/Optimization-Charging-Station-Network-MscThesis
+  - GiovanniFilomeno/MSc-Artificial-Intelligence
